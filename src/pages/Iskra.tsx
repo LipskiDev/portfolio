@@ -48,7 +48,7 @@ export default function Iskra() {
             <a href={ddgiImage} target="_blank" rel="noreferrer" className="block" aria-label="Open full-size DDGI screenshot">
               <img src={ddgiImage} alt="DDGI scene with a winged statue in a stone rotunda illuminated by warm red and white light" width={2559} height={1422} decoding="async" className="block h-auto w-full" />
             </a>
-            <figcaption className="border-t border-white/10 px-4 py-3">DDGI / Indirect lighting</figcaption>
+            <figcaption className="border-t border-white/10 px-4 py-3">DDGI</figcaption>
           </figure>
         </section>
 
