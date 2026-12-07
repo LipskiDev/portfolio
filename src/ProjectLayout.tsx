@@ -1,6 +1,7 @@
 import { Link, Outlet, useLocation } from "react-router-dom";
 
 const projectLinks = [
+  { path: "/projects/iskra", title: "Iskra" },
   { path: "/projects/iryven", title: "Iryven" },
   { path: "/projects/rodan", title: "Rodan" },
   { path: "/projects/velos", title: "Velos" },
